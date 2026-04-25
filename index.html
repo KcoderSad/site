@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureLab 2.0 — 12 Путей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div id="modal-body">
+            <!-- Сюда JS подставит данные -->
+        </div>
+    </div>
+</div>
+<body>
+
+    <nav>
+        <div class="logo">FUTURE<span>LAB</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-item">Главная</a></li>
+            <li><a href="#jobs" class="nav-item">Профессии</a></li>
+            <li><a href="#quiz" class="nav-item">Тест</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="page active">
+        <h1>Выбери Свое Завтра</h1>
+        <p>12 уникальных траекторий развития в мире технологий.</p>
+        <button id="startBtn">Начать тест</button>
+    </section>
+
+    <section id="jobs" class="page">
+        <div class="cards-grid">
+            <!-- IT & AI -->
+            <div class="card"><div class="badge">IT</div><h3>Архитектор ИИ</h3><p>Логика машин.</p></div>
+            <div class="card"><div class="badge">IT</div><h3>Детектив данных</h3><p>Поиск улик в коде.</p></div>
+            <div class="card"><div class="badge">IT</div><h3>Этик тех-систем</h3><p>Мораль роботов.</p></div>
+            <!-- BIO & MED -->
+            <div class="card"><div class="badge">BIO</div><h3>Дизайнер генома</h3><p>Правка ДНК.</p></div>
+            <div class="card"><div class="badge">BIO</div><h3>Биохакер</h3><p>Апгрейд тела.</p></div>
+            <div class="card"><div class="badge">MED</div><h3>Телехирург</h3><p>Операции по сети.</p></div>
+            <!-- ECO & TECH -->
+            <div class="card"><div class="badge">ECO</div><h3>Сити-фермер</h3><p>Сады на крышах.</p></div>
+            <div class="card"><div class="badge">ECO</div><h3>Климат-инженер</h3><p>Управление погодой.</p></div>
+            <div class="card"><div class="badge">TECH</div><h3>Кибер-техник</h3><p>Ремонт андроидов.</p></div>
+            <!-- SPACE & OTHER -->
+            <div class="card"><div class="badge">SPACE</div><h3>Космо-гид</h3><p>Туры на Марс.</p></div>
+            <div class="card"><div class="badge">VR</div><h3>Зодчий миров</h3><p>Проектировщик VR.</p></div>
+            <div class="card"><div class="badge">LAW</div><h3>Виртуальный юрист</h3><p>Права в сети.</p></div>
+        </div>
+    </section>
+
+    <section id="quiz" class="page">
+        <div class="quiz-box">
+            <div id="quiz-content">
+                <div class="progress-bar"><div id="progress-fill"></div></div>
+                <h3 id="q-text">Загрузка...</h3>
+                <div id="q-options" class="options-list"></div>
+            </div>
+            <div id="quiz-result" style="display: none;">
+                <h2 id="res-name"></h2>
+                <p id="res-desc"></p>
+                <button onclick="resetQuiz()">Пройти еще раз</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
